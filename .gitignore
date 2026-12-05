@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.vscode/
+*.log
+*.zip
+Thumbs.db
+.DS_Storegit add .
